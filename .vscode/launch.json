@@ -6,7 +6,7 @@
       "name": "Website: dev server",
       "request": "launch",
       "type": "node-terminal",
-      "cwd": "${workspaceFolder}/website"
+      "cwd": "${workspaceFolder}"
     }
   ]
 }

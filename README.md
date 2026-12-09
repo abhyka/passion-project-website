@@ -1,63 +1,38 @@
-# Astro Starter Kit: Blog
+# Seen Twice — dev log
 
-```sh
-npm create astro@latest -- --template blog
+The dev-log website for the Seen Twice passion project, built with
+[Astro](https://astro.build). The installation lives in its own repository:
+[passion-project-installation](https://github.com/abhyka/passion-project-installation).
+
+Live site: https://abhyka.github.io/passion-project-website/
+
+## Develop
+
+Requires Node.js >= 22.23.4.
+
+```bash
+npm install
+npm run dev        # http://localhost:4321/passion-project-website/
+npm run build      # outputs to dist/
+npm run preview    # serve the built site locally
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Writing a post
 
-Features:
+Add a Markdown or MDX file to `src/content/blog/`. The frontmatter fields are
+defined in `src/content.config.ts`.
 
-- ✅ Minimal styling (make it your own!)
-- ✅ 100/100 Lighthouse performance
-- ✅ SEO-friendly with canonical URLs and Open Graph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
+## Links
 
-## 🚀 Project Structure
+The site is served from a subpath on GitHub Pages, so internal links must go
+through the `url()` helper in `src/lib/url.ts`:
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── content/
-│   ├── layouts/
-│   └── pages/
-├── astro.config.mjs
-├── README.md
-├── package.json
-└── tsconfig.json
+```astro
+<a href={url('/blog/')}>Blog</a>
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Deploy
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-The `src/content/` directory contains "collections" of related Markdown and MDX documents. Use `getCollection()` to retrieve posts from `src/content/blog/`, and type-check your frontmatter using an optional schema. See [Astro's Content Collections docs](https://docs.astro.build/en/guides/content-collections/) to learn more.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
-
-## Credit
-
-This theme is based off of the lovely [Bear Blog](https://github.com/HermanMartinus/bearblog/).
+Every push to `main` deploys to GitHub Pages via
+`.github/workflows/deploy.yml`. When moving to Vercel or a custom domain, set
+`site` to the new URL and `base` to `'/'` in `astro.config.mjs`.
