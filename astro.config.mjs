@@ -6,7 +6,10 @@ import { defineConfig, fontProviders } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://example.com',
+	// GitHub Pages serves this repo from a subpath. When moving to Vercel (or a
+	// custom domain), set `site` to the new URL and `base` to '/'.
+	site: 'https://abhyka.github.io',
+	base: '/passion-project',
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{
