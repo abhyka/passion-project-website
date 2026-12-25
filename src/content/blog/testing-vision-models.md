@@ -73,7 +73,7 @@ different places, so comparing them would not be fair.
 
 ## Next steps
 
-- Measure the times again, with the laptop plugged in
+- Check if my laptop stays fast enough when it runs for a long time
 - Next week: test with my laptop webcam, in my own room
 - Try motion tracking for view A
 - Write one short prompt that works for both views
