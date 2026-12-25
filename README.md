@@ -19,15 +19,19 @@ npm run preview    # serve the built site locally
 
 ## Writing a post
 
-Add a Markdown or MDX file to `src/content/blog/`. The frontmatter fields are
-defined in `src/content.config.ts`.
+Copy `src/content/blog/example-post.md`, rename it and fill it in. The file name
+becomes the link. Posts with `draft: true` only show up in `npm run dev`. Remove
+that line to publish the post.
+
+The site name and description are in `src/consts.ts`, the intro text is in
+`src/pages/index.astro`.
 
 ## Links
 
 Internal links go through the `url()` helper in `src/lib/url.ts`:
 
 ```astro
-<a href={url('/blog/')}>Blog</a>
+<a href={url('/')}>Home</a>
 ```
 
 ## Deploy
