@@ -4,12 +4,14 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
+// Vercel sets this to the site's production domain during a build. Astro uses it for the
+// sitemap, the RSS feed and share links. Local builds fall back to localhost.
+const domain = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const site = domain ? `https://${domain}` : 'http://localhost:4321';
+
 // https://astro.build/config
 export default defineConfig({
-	// GitHub Pages serves this repo from /passion-project-website/. When moving to Vercel (or a
-	// custom domain), set `site` to the new URL and `base` to '/'.
-	site: 'https://abhyka.github.io',
-	base: '/passion-project-website',
+	site,
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{
