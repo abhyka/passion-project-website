@@ -1,6 +1,7 @@
 // @ts-check
 
 import mdx from '@astrojs/mdx';
+import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 
@@ -12,7 +13,7 @@ const site = domain ? `https://${domain}` : 'http://localhost:4321';
 // https://astro.build/config
 export default defineConfig({
 	site,
-	integrations: [mdx(), sitemap()],
+	integrations: [mdx(), react(), sitemap()],
 	fonts: [
 		{
 			provider: fontProviders.local(),
