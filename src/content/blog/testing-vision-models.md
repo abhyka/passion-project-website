@@ -53,6 +53,10 @@ Qwen3.5 said the figure was **standing**. From four seconds of video, it said th
 The character has no face, hair or clothes, but most keywords were still about how it looks:
 "pink", "human", "robot", "dancing" and "3D". Even a plain figure has an appearance.
 
+The question changes the answer. When I asked what the movement expresses, the words became "dancing",
+"energetic", "rhythmic", "graceful" and "expressive". But the model also invents things. It called a stick
+figure that stood completely still "tired", "stiff" and "exhausted".
+
 ## Difficulties
 
 - **Memory:** Qwen4 was my first idea, but its smallest version is 36 GB. That does not fit on my
@@ -70,6 +74,7 @@ different places, so comparing them would not be fair.
 ## Next steps
 
 - Measure the times again, with the laptop plugged in
+- Next week: test with my laptop webcam, in my own room
 - Try motion tracking for view A
 - Write one short prompt that works for both views
 - Later: show the model people who look different but do the same thing, and compare what it says
