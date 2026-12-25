@@ -1,6 +1,6 @@
 ---
 title: 'Testing what AI sees in people'
-description: 'Setting up the project, comparing two vision models, and a first look at movement without appearance.'
+description: 'Comparing two vision models, a first look at movement without appearance, and automatic checks for my code.'
 pubDate: 2026-12-25
 ---
 
@@ -8,8 +8,8 @@ Today I set up the project and ran the first tests. The main question was simple
 model that runs on my own laptop recognise people, what they are doing and how they look?
 
 The installation will look at each visitor twice. View A only gets the movement. View B gets the
-full image, with the appearance. Both views use the same model and the same prompt, so only the
-input changes. Most of today was about B.
+full video, with the appearance. Both views use the same model and the same prompt, so only the
+input changes. Most of today was about B. I also drew a first flowchart of the whole installation.
 
 I worked with Claude Code, which wrote most of the code and ran the tests on my laptop. I chose
 what to test and which direction to take.
@@ -57,12 +57,29 @@ The question changes the answer. When I asked what the movement expresses, the w
 "energetic", "rhythmic", "graceful" and "expressive". But the model also invents things. It called a stick
 figure that stood completely still "tired", "stiff" and "exhausted".
 
+I also tested if one model can answer for A and B **at the same time**. It can. With still images, both answers
+took 7.6 seconds together, against 10.5 seconds one after the other. Nine of the ten answers were
+exactly the same.
+
+### Automatic checks
+
+At the end of the day, both the installation and this website got their own automatic checks. They run on GitHub
+every time I want to add something. To try them out, a bug was added on purpose: the code accepted six
+keywords instead of five. The checks stopped it.
+
+The real model is too big for GitHub, so the tests use a **fake model** that gives fixed answers. That
+taught me the difference between two kinds of testing. The automatic tests check if the code works. Whether
+the words about a person are right or fair is something I have to judge myself, with the real model.
+
 ## Difficulties
 
 - **Memory:** Qwen4 was my first idea, but its smallest version is 36 GB. That does not fit on my
   laptop.
 - **Battery:** my laptop dropped to 1% during a test, and everything became very slow. The times
   above are approximate too, because that test also ran on battery.
+- **Speed:** my laptop slows down when it keeps working. The same video took 9 seconds at first, and 17
+  seconds three questions later. If the answers can't be in real time, I will design the experience around
+  the wait.
 - **Stick figures:** the model knew which way a drawn figure walked, but it missed waving, jumping
   and squatting.
 - **Checking the answers:** the score for actions is a rough word match. I still have to check by eye
@@ -73,8 +90,14 @@ different places, so comparing them would not be fair.
 
 ## Next steps
 
-- Check if my laptop stays fast enough when it runs for a long time
-- Next week: test with my laptop webcam, in my own room
+This week was for exploring, research and rough tests. Next week starts with a concrete plan for
+everything. After that:
+
+- Test with my laptop webcam, in my own room
 - Try motion tracking for view A
-- Write one short prompt that works for both views
+- Check if my laptop stays fast enough when it runs for a long time
+- Write one short prompt that works for both views, and asks more about the movement
+- Ask my coaches if I may show words about emotions at school, because the EU has
+  [strict rules](https://fpf.org/blog/red-lines-under-eu-ai-act-unpacking-the-prohibition-of-emotion-recognition-in-the-workplace-and-education-institutions/)
+  for AI that reads them
 - Later: show the model people who look different but do the same thing, and compare what it says
