@@ -17,6 +17,15 @@ npm run build      # outputs to dist/
 npm run preview    # serve the built site locally
 ```
 
+## Checks
+
+```bash
+./check.sh   # builds the site and looks for broken internal links
+```
+
+GitHub runs the same file on every pull request. Vercel makes a preview of each pull
+request and publishes `main`.
+
 ## Writing a post
 
 Copy `src/content/blog/example-post.md`, rename it and fill it in. The file name
