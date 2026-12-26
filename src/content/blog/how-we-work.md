@@ -28,7 +28,7 @@ with the tests, while I work on the experience, the visuals and the whole setup.
 
 Matt also lets AI agents work on their own while he is away. I don't want that right now, because I am still
 learning. I want to see how Claude works, so the coding will happen in VS Code on my MacBook, open right next to
-the desktop where I plan and research.
+the desktop where I plan, design and research.
 
 I also picked one model to focus on until there is a working experience: **Qwen3.5**, running in MLX. In
 [yesterday's tests](/blog/testing-vision-models/) it was better at saying what people do. Gemma 4 was about twice as
