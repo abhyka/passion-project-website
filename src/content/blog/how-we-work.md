@@ -1,6 +1,6 @@
 ---
 title: 'A way of working'
-description: 'How Claude and I will build the installation: design first, then short rounds of developing, testing and analysing.'
+description: 'How Claude and I will build the installation: a loop that starts again every week with what we found the week before.'
 pubDate: 2026-12-26
 ---
 
@@ -12,17 +12,19 @@ liked most is a skill he calls [grill-me](https://www.aihero.dev/skills-grill-me
 keeps asking you questions about it until the idea is clear. I want to use that for Seen Twice, but only after I
 have done more design and planning myself.
 
-This is the way of working that came out of it. Abh is me, and Claude is the AI I work with.
+This is the way of working that came out of it. Halim is me, and Claude is the AI I work with.
 
-![Flowchart in three rows. Plan: Abh designs the experience, Claude asks questions about it, and together they write issues. Repeat: one day to develop, one day to test, one day to analyse, then the next round. Every evening: Claude drafts the blog post, Abh checks it, and Claude publishes it after Abh says yes.](../../assets/how-we-work.png)
+![Flowchart with a weekly loop of six steps: Halim designs, Claude asks questions about the design, together they write the issues of the week, Claude develops, then they test and analyse, and the loop goes back to design. At the start of each week they look at last week's findings and feedback and adjust the plan. Below it, every evening: Claude drafts the blog post, Halim checks it, and Claude publishes it after Halim says yes.](../../assets/how-we-work.png)
 
-I first design the experience the way I think it will work. Then comes the grilling, and what is left becomes a
-list of small tasks. Each task is written as **Given, When, Then**. For example: given a visitor in front of the
-camera, when the model has looked at them, then five keywords appear.
+It is a loop, not a straight line from a first idea to a finished installation. Every week starts with a look back at
+the findings and feedback of the week before, so we can adjust the plan and correct our course.
 
-After that we work in rounds: one day to develop, one day to test and one day to analyse. That gives at least two
-test sessions and one new version every week. Claude writes the code, starting with the tests, while I work on the
-experience, the visuals and the whole setup.
+Then I design the experience the way I think it will work, based on what we found. Next comes the grilling, and what
+is left becomes the list of tasks for that week. Each task is written as **Given, When, Then**. For example: given a
+visitor in front of the camera, when the model has looked at them, then five keywords appear.
+
+After that we develop, test and analyse, and the next week starts with the results. Claude writes the code, starting
+with the tests, while I work on the experience, the visuals and the whole setup.
 
 Matt also lets AI agents work on their own while he is away. I don't want that right now, because I am still
 learning. I want to see how Claude works, so the coding will happen in VS Code on my MacBook, open right next to
