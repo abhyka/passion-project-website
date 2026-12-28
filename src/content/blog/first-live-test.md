@@ -37,6 +37,7 @@ The way of working changed as well. Claude was in two places, in our chat and on
 one to the other. I had become a "meat proxy" between them. Now I only write in the chat, and Claude writes the code
 on my Mac from there.
 
-At the end of the evening we removed the stick figures and the tests we no longer use, and went through the code of view B step by
-step, from the command that starts it to the last file. I had never used Python or this kind of model in this way,
-and I want to be able to work on it myself.
+At the end of the evening we removed the stick figures and the tests we no longer use, and went through the code of
+view B step by step, from the command that starts it to the last file. I had never used Python or this kind of model
+in this way, and I want to be able to work on it myself. So from now on, we review the code together every day, before
+we write the blog post.
